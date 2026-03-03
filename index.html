@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Minhas Tarefas</h1>
+      <p>Gerencie suas atividades do dia</p>
+      <p id="contadorTexto">Nenhuma tarefa adicionada.</p>
+    </header>
+
+    <main>
+      <section id="formulario">
+        <input
+          id="inputTarefa"
+          type="text"
+          placeholder="Digite uma tarefa..."
+        />
+        <button id="btnAdicionar" type="button" onclick="adicionarTarefa()">
+          Adicionar
+        </button>
+      </section>
+
+      <section id="listaTarefas">
+        <ul id="lista"></ul>
+      </section>
+    </main>
+
+    <footer>Aula 02 - Revisão HTML, CSS e JavaScript</footer>
+
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
